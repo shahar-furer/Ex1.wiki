@@ -1,4 +1,4 @@
-###  ### ### ** Welcome to the Ex1 wiki!**
+ # # # ** Welcome to the Ex1 wiki!**
 
 ## our project deals with complex functions.
 ## the main classes are:
